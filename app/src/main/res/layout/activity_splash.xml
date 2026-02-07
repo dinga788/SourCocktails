@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_pink">
+
+    <View
+        android:id="@+id/white_circle"
+        android:layout_width="230dp"
+        android:layout_height="237dp"
+        android:layout_marginTop="233dp"
+        android:background="@drawable/bg_circle_white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.053" />
+
+    <ImageView
+        android:id="@+id/icon_cocktail"
+        android:layout_width="96dp"
+        android:layout_height="116dp"
+        android:src="@drawable/ic_cocktail"
+        android:scaleType="centerInside"
+        android:contentDescription="@string/icon_cocktail_description"
+        app:layout_constraintTop_toTopOf="@id/white_circle"
+        app:layout_constraintBottom_toBottomOf="@id/white_circle"
+        app:layout_constraintStart_toStartOf="@id/white_circle"
+        app:layout_constraintEnd_toEndOf="@id/white_circle"
+        tools:ignore="ContentDescription" />
+
+    <TextView
+        android:id="@+id/text_sour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/abeezee_regular"
+        android:text="Sour"
+        android:textColor="@color/text_dark"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/white_circle" />
+
+    <TextView
+        android:id="@+id/text_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/abeezee_italic"
+        android:text="Best drink receipes"
+        android:textColor="@color/text_dark"
+        android:textSize="24sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_sour" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
